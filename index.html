@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Promise Day | TrustOS</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Lora:ital,wght@0,400;0,500;1,400&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- 1. Soft System Initialization (Boot Screen) -->
+    <div id="boot-screen">
+        <div class="terminal-container">
+            <div id="terminal-text"></div>
+            <span class="cursor">_</span>
+        </div>
+    </div>
+
+    <!-- V2 Background Elements -->
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <canvas id="particle-canvas"></canvas>
+
+    <!-- Main Content (Hidden initially) -->
+    <main id="main-interface" class="hidden">
+
+        <!-- Header -->
+        <header class="hero-section">
+            <div class="header-badge">System Status: Stable ❤️</div>
+            <h1>The Promise Protocol</h1>
+            <p class="subtitle">A sincere commitment to us.</p>
+        </header>
+
+        <!-- 2. Interactive Promise Cards -->
+        <section id="promises" class="content-section">
+            <h2>Core Promises</h2>
+            <div class="card-grid">
+                <!-- Card 1 -->
+                <div class="promise-card" tabindex="0">
+                    <div class="card-front">
+                        <div class="icon">🛡️</div>
+                        <h3>Safe Harbor</h3>
+                        <p class="summary">Always Supporting You</p>
+                    </div>
+                    <div class="card-back">
+                        <p>No matter how chaotic the world gets, I promise to be your calm. You never have to face
+                            anything alone.</p>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="promise-card" tabindex="0">
+                    <div class="card-front">
+                        <div class="icon">👂</div>
+                        <h3>Active Listener</h3>
+                        <p class="summary">Always Listening</p>
+                    </div>
+                    <div class="card-back">
+                        <p>I promise to listen to understand, not just to reply. Your thoughts and feelings will always
+                            matter to me.</p>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="promise-card" tabindex="0">
+                    <div class="card-front">
+                        <div class="icon">🌱</div>
+                        <h3>Growth Sync</h3>
+                        <p class="summary">Growing Together</p>
+                    </div>
+                    <div class="card-back">
+                        <p>I promise to grow with you, celebrating every version of who you are and who you become.</p>
+                    </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="promise-card" tabindex="0">
+                    <div class="card-front">
+                        <div class="icon">✨</div>
+                        <h3>Joy Source</h3>
+                        <p class="summary">Making You Smile</p>
+                    </div>
+                    <div class="card-back">
+                        <p>I promise to prioritize your happiness and find little ways to make you smile every single
+                            day.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. Gamer + Tech Profile Panel -->
+        <section id="profile" class="content-section">
+            <div class="hud-panel">
+                <div class="hud-header">User Profile: <span class="highlight">Her</span></div>
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <span class="label">Loyalty Level</span>
+                        <div class="progress-bar">
+                            <div class="fill" style="width: 100%"></div>
+                        </div>
+                        <span class="value">MAX</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="label">Happiness Buff</span>
+                        <div class="status-active">ACTIVE ✨</div>
+                    </div>
+                    <div class="stat-item">
+                        <span class="label">Fav Game</span>
+                        <span class="value">Valorant (Reyna)</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="label">Class</span>
+                        <span class="value">Coder / Creator</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Promise Letter Section -->
+        <section id="letter" class="content-section">
+            <div class="paper-container">
+                <div class="typewriter-content">
+                    <p>Dear You,</p>
+                    <p>This isn't just about today. It's about a consistent choice I make every day—to choose you, to
+                        care for you, and to be someone you can rely on without hesitation.</p>
+                    <p>I promise to be steady when things are shaky, warm when things are cold, and always, always on
+                        your team.</p>
+                    <p>With all my heart,<br>Me</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Interactive Promise Seal -->
+        <section id="seal-section" class="content-section">
+            <button id="seal-promise-btn">
+                <span class="btn-text">Seal These Promises 🤍</span>
+                <span class="btn-glow"></span>
+            </button>
+            <div id="confirmation-msg" class="hidden">
+                <div class="check-icon">✔️</div>
+                <h3>Promises Sealed Forever</h3>
+                <p>Recorded in the TrustOS Database.</p>
+            </div>
+        </section>
+
+        <!-- 6. Warm Ending (Replaced with Marquee in V3) -->
+        <div style="height: 100px;"></div> <!-- Spacer -->
+
+    </main>
+
+    <!-- V3 Marquee Footer -->
+    <div class="marquee-footer">
+        <div class="marquee-content">
+            PROMISE DAY 2026 • TRUST OS STABLE • FOREVER LOADING • ALWAYS YOU • PROMISE DAY 2026 • TRUST OS STABLE •
+            FOREVER LOADING • ALWAYS YOU •
+        </div>
+    </div>
+
+    <!-- Music Control -->
+    <button id="music-toggle" title="Play Music">🎵</button>
+    <audio id="bg-music" loop>
+        <!-- Using a placeholder calming track or empty src until user provides one, 
+             for now we'll handle the 'play' logic gracefully if no src -->
+        <source src="assets/music.mp3" type="audio/mp3">
+    </audio>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
